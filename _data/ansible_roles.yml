@@ -92,12 +92,14 @@
 - gimp
 - git
 - gitea
+- gitea_act_runner
 - gitlab
 - gitlab_runner
 - glusterfs
 - gnome
 - go
 - gotop
+- grafana
 - haproxy
 - hashicorp
 - hostname
@@ -121,6 +123,7 @@
 - locale
 - logrotate
 - logstash
+- loki
 - lynis
 - mailhog
 - maintenance
@@ -158,6 +161,7 @@
 - p10k
 - packer
 - perforce
+- pgbackrest
 - php
 - php_fpm
 - pip
@@ -204,6 +208,7 @@
 - sysctl
 - sysstat
 - systemd
+- tailscale
 - telegraf
 - terraform
 - test_connection
@@ -231,6 +236,7 @@
 - vector
 - victoriametrics
 - virtualbox
+- wireguard
 - xinetd
 - zabbix_agent
 - zabbix_proxy
